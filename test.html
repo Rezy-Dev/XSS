@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>chatbot</title>
+</head>
+<body>
+    <h1>External Site Using FINN's Chatbot</h1>
+    <p>This chatbot uses FINN's API key</p>
+    <script src="https://chat.kindlycdn.com/kindly-chat.js" 
+            data-bot-key="6f12ae54-b215-4e84-ba6d-56855bffbd96">
+    </script>
+    
+    <h2>Cost Impact Calculator</h2>
+    <div id="cost">Cost to FINN: $<span id="costDisplay">0.00</span></div>
+    <button onclick="addCost()">Simulate Chat ($0.01)</button>
+    
+    <script>
+        let totalCost = 0;
+        function addCost() {
+            totalCost += 0.01;
+            document.getElementById('costDisplay').textContent = totalCost.toFixed(2);
+        }
+    </script>
+</body>
+</html>
